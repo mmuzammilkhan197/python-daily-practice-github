@@ -3,6 +3,8 @@ class Student:
 
 student1 = Student()
 student2 = Student()
+student3 = Student()
+
 
 student1.name = "Ali"
 student2.name = "Ahmed"
