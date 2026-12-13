@@ -1,6 +1,6 @@
 class Student:
     name = "Muzammil"
-    age = 22
+    age = 19
 
 student1 = Student()
 
